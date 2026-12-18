@@ -28,7 +28,6 @@ class _A01PageUIState extends State<A01PageUI> {
           padding: const EdgeInsets.all(14.0),
           child: Column(
             children: [
-              // การ์ดพื้นหลังสีชมพูด้านบนพร้อมปุ่มย้อนกลับ
               Expanded(
                 flex: 6,
                 child: Container(
@@ -39,7 +38,6 @@ class _A01PageUIState extends State<A01PageUI> {
                   ),
                   child: Stack(
                     children: [
-                      // รูปภาพจรวดตรงกลาง
                       Center(
                         child: Padding(
                           padding: const EdgeInsets.all(24.0),
@@ -55,7 +53,6 @@ class _A01PageUIState extends State<A01PageUI> {
                           ),
                         ),
                       ),
-                      // ปุ่มลูกศรย้อนกลับมุมบนซ้าย
                       Positioned(
                         top: 12,
                         left: 12,
@@ -72,7 +69,6 @@ class _A01PageUIState extends State<A01PageUI> {
                   ),
                 ),
               ),
-              // ส่วนข้อความและปุ่มด้านล่าง
               Expanded(
                 flex: 4,
                 child: Padding(
@@ -94,7 +90,7 @@ class _A01PageUIState extends State<A01PageUI> {
                           ),
                           const SizedBox(height: 14),
                           Text(
-                            'Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nDiam maecenas mi non sed ut odio. Non, justo, sed facilisi\net. Eget viverra urna, vestibulum egestas faucibus\negestas. Sagittis nam velit volutpat eu nunc.',
+                            'Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nDiam maecenas mi non sed ut odio. Non, justo, sed facilisi\net. Eget viverra urna, vestibulum egestas faucibus\negastas. Sagittis nam velit volutpat eu nunc.',
                             textAlign: TextAlign.center,
                             style: GoogleFonts.outfit(
                               fontSize: 12,
@@ -104,7 +100,6 @@ class _A01PageUIState extends State<A01PageUI> {
                           ),
                         ],
                       ),
-                      // ปุ่มคู่ Sign in / Register
                       Container(
                         height: 60,
                         decoration: BoxDecoration(
@@ -120,7 +115,6 @@ class _A01PageUIState extends State<A01PageUI> {
                         ),
                         child: Row(
                           children: [
-                            // ปุ่ม Sign in
                             Expanded(
                               child: GestureDetector(
                                 onTap: _goToA02,
@@ -145,7 +139,6 @@ class _A01PageUIState extends State<A01PageUI> {
                                 ),
                               ),
                             ),
-                            // ปุ่ม Register
                             Expanded(
                               child: GestureDetector(
                                 onTap: _goToA02,
